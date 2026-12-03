@@ -1295,6 +1295,8 @@ ${link}`);
     }
 
     function initFirebaseSync() {
+      if (!state.firebaseConfig) state.firebaseConfig = { apiKey: "AIzaSyDvnt2jDOivmx5Q8Yo5E_2h-HrwgpTZKjw", authDomain: "://firebaseapp.com", projectId: "tahadi-29931", storageBucket: "tahadi-29931.firebasestorage.app", messagingSenderId: "812368735650", appId: "1:812368735650:web:f902888cd08eada5c5d6fb" };
+
       if (!state.firebaseConfig || typeof firebase === 'undefined') return;
       try {
         const appName = 'impossible_challenge_app';
